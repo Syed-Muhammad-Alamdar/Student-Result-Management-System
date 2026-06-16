@@ -1,17 +1,18 @@
-# Employee Salary Calculator
+# Student Result Management System
 
-A lightweight payroll interface designed to process a base wage input and apply real-time allowance calculations using native JavaScript math logic.
+A dynamic metric calculator that tracks academic performance thresholds across courses, calculates precise tracking metrics, and assigns grades based on standard scale logic.
 
 ## 🚀 Features
-* **Automated Allowance Processing:** Dynamically evaluates custom financial breakups including House Rent Allowance (HRA at 20%), Medical benefits (10%), and Performance Bonuses (5%).
-* **Gross Assessment:** Instantly sums the financial layers into a distinctively highlighted gross total block.
-* **Modern Interface Elements:** Outfitted with interactive box shadows, soft focus shifts, and a fully reactive execution trigger.
+* **Multi-Subject Aggregation:** Tracks distinct subject fields up to 100 max values each, smoothly parsing totals dynamically.
+* **Precision Percentage Math:** Automates performance metrics across standard 300-point bounds.
+* **Conditional Evaluation Engine:** Runs complex nested `if / else if` branches to instantly map scores to letter grades (**Grade A**, **Grade B**, **Grade C**, or **Fail**).
+* **Immersive Visual Design:** Built over a dark gradient view model containing custom styling and card scales on element hovers.
 
 ## 🛠️ Tech Stack
 * HTML5
-* CSS3 (Flexbox architecture & clean form layouts)
-* JavaScript (DOM Processing & Mathematical Parsing)
+* CSS3 (Advanced hover scale transformations & text-shadow layer controls)
+* JavaScript (Data processing, Percentage math equations, and Conditional branches)
 
 ## 📁 Code Summary
-* Employs native `Number()` casting to avoid input string concatenation bugs.
-* Outputs finalized figures to targeted semantic blocks utilizing clean `.innerHTML` assignments.
+* Performs conditional branching tests across specific mathematical ranges (`ppercentage >= 80`, etc.).
+* Highlights grade feedback by targeting separate container tags dynamically.
